@@ -1,0 +1,14 @@
+PATCH: 0086A
+PATCH0080 STABILITY FIX - import AgentLink in app/main.py; remove __pycache__; keep 79C scope.
+
+
+[PATCH 0081] API: Institutional Admin Upload + Multi-Agent Knowledge Linking + Agent Links (admin UI)
+
+
+[PATCH 0084] API HOTFIX: fix crash by baselining on PATCH81; add RAG summary fallback + delegate endpoint (admin + explicit source_agent_id).
+
+
+[PATCH 0085] API: Chat upload intent (chat/agent/institutional), preserve filename; store agent identity on messages; list messages includes agent info.
+
+
+[PATCH 0086A] API: Fix chat upload 500 by enforcing intent rules; chat intent no longer links agent knowledge; include thread-scoped chat files in RAG context; upload errors return JSON 400.
